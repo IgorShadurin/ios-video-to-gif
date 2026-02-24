@@ -5,7 +5,7 @@
 	<key>CFBundleDevelopmentRegion</key>
 	<string>$(DEVELOPMENT_LANGUAGE)</string>
 	<key>CFBundleDisplayName</key>
-	<string>AwesomeApp</string>
+	<string>Video to GIF Maker</string>
 	<key>CFBundleExecutable</key>
 	<string>$(EXECUTABLE_NAME)</string>
 	<key>CFBundleIdentifier</key>
@@ -13,47 +13,21 @@
 	<key>CFBundleInfoDictionaryVersion</key>
 	<string>6.0</string>
 	<key>CFBundleName</key>
-	<string>$(PRODUCT_NAME)</string>
+	<string>Video to GIF Maker</string>
 	<key>CFBundlePackageType</key>
 	<string>$(PRODUCT_BUNDLE_PACKAGE_TYPE)</string>
 	<key>CFBundleShortVersionString</key>
 	<string>$(MARKETING_VERSION)</string>
-	<key>CFBundleURLTypes</key>
-	<array>
-		<dict>
-			<key>CFBundleTypeRole</key>
-			<string>Editor</string>
-			<key>CFBundleURLName</key>
-			<string>com.awesomeapp.google</string>
-			<key>CFBundleURLSchemes</key>
-			<array>
-				<string>com.googleusercontent.apps.390295525732-ujjjpmi9dcs2oslajhrd463n2221fvms</string>
-			</array>
-		</dict>
-	</array>
 	<key>CFBundleVersion</key>
 	<string>$(CURRENT_PROJECT_VERSION)</string>
-	<key>GOOGLE_IOS_CLIENT_ID</key>
-	<string>390295525732-ujjjpmi9dcs2oslajhrd463n2221fvms.apps.googleusercontent.com</string>
 	<key>ITSAppUsesNonExemptEncryption</key>
 	<false/>
 	<key>LSRequiresIPhoneOS</key>
 	<true/>
-	<key>MOBILE_API_BASE_URL</key>
-	<string>https://app.awesomeapp.com</string>
-	<key>NSAppTransportSecurity</key>
-	<dict>
-		<key>NSAllowsArbitraryLoads</key>
-		<true/>
-	</dict>
 	<key>NSPhotoLibraryAddUsageDescription</key>
-	<string>We need photo library access to save your generated videos.</string>
+	<string>Allow saving generated GIF files to your Photo Library.</string>
 	<key>NSPhotoLibraryUsageDescription</key>
-	<string>We need photo library access to save your generated videos.</string>
-	<key>STORAGE_BASE_URL</key>
-	<string>https://static.awesomeapp.com/</string>
-	<key>STORAGE_UPLOAD_ORIGIN</key>
-	<string>https://app.awesomeapp.com</string>
+	<string>Allow selecting videos from your Photo Library for GIF conversion.</string>
 	<key>UIApplicationSceneManifest</key>
 	<dict>
 		<key>UIApplicationSupportsMultipleScenes</key>

@@ -2,3 +2,6 @@ DerivedData/
 .DS_Store
 Pods/
 data/
+.build/
+simulator-*.png
+test_media/
