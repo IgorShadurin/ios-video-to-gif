@@ -5,7 +5,7 @@
 ## Features
 - 3-step UX: pick source, tune settings, convert/save.
 - Fast first-frame preview and source metadata summary.
-- GIF controls: FPS, quality, max dimension, clip range, loop count.
+- GIF controls: FPS, quality, max dimension, loop count.
 - Local conversion pipeline with progress reporting and guarded failure handling.
 - Save generated GIFs to Photos.
 - Monetization flow with StoreKit plans:
@@ -16,13 +16,13 @@
 
 ## Showcase
 ### Step 1 - Source
-![Step 1 Source](showcase/step-source.png)
+<img src="showcase/step-source.png" alt="Step 1 Source" width="300" />
 
-### Step 2 - Settings
-![Step 2 Settings](showcase/step-settings.png)
+### Step 2 - Import
+<img src="showcase/step-settings.png" alt="Step 2 Import" width="300" />
 
 ### Step 3 - Convert
-![Step 3 Convert](showcase/step-convert.png)
+<img src="showcase/step-convert.png" alt="Step 3 Convert" width="300" />
 
 ## StoreKit Product IDs
 - `videotogif_weekly`

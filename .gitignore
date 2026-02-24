@@ -5,3 +5,7 @@ data/
 .build/
 simulator-*.png
 test_media/
+PLAN.md
+RESEARCH_NOTES.md
+TEST_STRATEGY.md
+prompt.txt
