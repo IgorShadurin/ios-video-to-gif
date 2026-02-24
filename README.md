@@ -15,23 +15,13 @@
 - Free tier: 1 conversion per day.
 
 ## Showcase
-### Step 1 - Source
-<img src="showcase/step-source.png" alt="Step 1 Source" width="300" />
-
-### Step 2 - Import
-<img src="showcase/step-settings.png" alt="Step 2 Import" width="300" />
-
-### Step 3 - Convert
-<img src="showcase/step-convert.png" alt="Step 3 Convert" width="300" />
+<p>
+  <img src="showcase/step-source.png" alt="Step 1 Source Screen" width="220" />
+  <img src="showcase/step-settings.png" alt="Step 2 Settings Screen" width="220" />
+  <img src="showcase/step-convert.png" alt="Step 3 Convert Screen" width="220" />
+</p>
 
 ## StoreKit Product IDs
 - `videotogif_weekly`
 - `videotogif_monthly`
 - `videotogif_lifetime`
-
-## Build
-Use Xcode or run:
-
-```bash
-xcodebuild -project AwesomeApp.xcodeproj -scheme AwesomeApp -destination 'platform=iOS Simulator,name=iPhone 16' build
-```
